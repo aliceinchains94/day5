@@ -1,0 +1,15 @@
+/* Remove default spacing and make the page black like space */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #000;
+  overflow: hidden;
+}
+
+/* The canvas fills the whole screen (phone, tablet or computer) */
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
